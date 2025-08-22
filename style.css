@@ -1,0 +1,91 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0; padding: 0;
+}
+
+.login-logo {
+  display: block;
+  margin: 20px auto;
+  width: 180px;
+}
+
+#loginSection, #registerSection {
+  width: 90%;
+  max-width: 500px;
+  margin: 30px auto;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+#loginSection input, #registerSection input, #registerSection select, #registerSection button {
+  display: block;
+  width: 90%;
+  margin: 10px auto;
+  padding: 8px;
+  font-size: 16px;
+}
+
+.panel-header {
+  background-color: #ffeb3b;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.panel-logo {
+  width: 60px;
+  margin-right: 10px;
+}
+
+.autos-activos {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  padding: 10px;
+  margin: 20px;
+}
+
+.autos-activos::-webkit-scrollbar {
+  height: 8px;
+}
+
+.autos-activos::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+.autos-activos::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.autos-activos div {
+  flex: 0 0 250px;
+  margin-right: 10px;
+  background-color: #fff;
+  border-left: 8px solid #2196f3;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.reloj.parpadeando {
+  animation: parpadeo 1s infinite;
+  color: black;
+}
+
+.reloj.detener {
+  animation: none;
+}
+
+@keyframes parpadeo {
+  0%,50%,100% { opacity:1; }
+  25%,75% { opacity:0; }
+}
+
+.alerta {
+  background-color: #ffe5e5;
+}

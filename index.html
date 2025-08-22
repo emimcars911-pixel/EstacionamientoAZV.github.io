@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estacionamiento</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOGIN -->
+  <div id="loginSection">
+    <img src="tu_logo.png" alt="Logo" class="login-logo">
+    <h2>Bienvenido</h2>
+    <form id="loginForm">
+      <input type="text" id="username" placeholder="Usuario" required>
+      <input type="password" id="password" placeholder="Contraseña" required>
+      <button type="submit">Iniciar sesión</button>
+    </form>
+  </div>
+
+  <!-- PANEL DE REGISTRO -->
+  <div id="registerSection" style="display:none;">
+    <div class="panel-header">
+      <img src="tu_logo.png" class="panel-logo" alt="Logo">
+      <h2>Panel de Registro de Autos</h2>
+    </div>
+    <form id="autoForm">
+      <input type="text" placeholder="Placa" required>
+      <input type="text" placeholder="Número de boleto" required>
+      <select id="tipoPago">
+        <option value="prepago">Prepago</option>
+        <option value="postpago">Postpago</option>
+      </select>
+      <input type="file" id="fotoAuto" accept="image/*" required>
+      <button type="submit">Registrar Auto</button>
+    </form>
+    <button id="logoutBtn">Cerrar sesión</button>
+  </div>
+
+  <!-- AUTOS ACTIVOS -->
+  <div id="autosActivosSection" class="autos-activos" style="display:none;">
+    <div id="listaAutos"></div>
+  </div>
+
+  <!-- Modal QR -->
+  <div id="qrModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; 
+      background:rgba(0,0,0,0.5); justify-content:center; align-items:center;">
+    <div style="background:#fff; padding:20px; border-radius:10px; text-align:center;">
+      <h3>Escanea este QR</h3>
+      <canvas id="qrModalCanvas"></canvas>
+      <br>
+      <button onclick="cerrarQR()">Cerrar</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
